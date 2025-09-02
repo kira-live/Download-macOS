@@ -29,7 +29,7 @@ env:
 
 jobs:
   build:
-    runs-on: macos-latest
+    runs-on: macos-14
     if: github.repository == 'kira-live/Download-macOS'
     steps:
       - uses: actions/checkout@v4
